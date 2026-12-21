@@ -1,0 +1,19 @@
+{
+  "name": "접는 각도 놀이",
+  "short_name": "각도 놀이",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffd9ec",
+  "theme_color": "#ffd9ec",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
