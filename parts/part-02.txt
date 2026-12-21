@@ -214,15 +214,15 @@ OsScnYvijZ+saRlevYIGlVwAIP/IxLb1AqrufhRR41Y8fRKFdsWrnXef0C300DrftzNEJfDW5AAATYam
 
   <section class="controls">
     <div class="princessRow" role="group" aria-label="공주 고르기">
-      <button class="princessBtn" data-princess=IMG_DATA["princess-snow.webp"] data-name="백설공주">
+      <button class="princessBtn" data-princess="princess-snow.webp" data-name="백설공주">
         <img data-img="princess-snow.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""><span>백설</span></button>
-      <button class="princessBtn" data-princess=IMG_DATA["princess-rapunzel.webp"] data-name="라푼젤">
+      <button class="princessBtn" data-princess="princess-rapunzel.webp" data-name="라푼젤">
         <img data-img="princess-rapunzel.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""><span>라푼젤</span></button>
-      <button class="princessBtn" data-princess=IMG_DATA["princess-ariel.webp"] data-name="에리얼">
+      <button class="princessBtn" data-princess="princess-ariel.webp" data-name="에리얼">
         <img data-img="princess-ariel.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""><span>에리얼</span></button>
-      <button class="princessBtn" data-princess=IMG_DATA["princess-elsa.webp"] data-name="엘사">
+      <button class="princessBtn" data-princess="princess-elsa.webp" data-name="엘사">
         <img data-img="princess-elsa.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""><span>엘사</span></button>
-      <button class="princessBtn on" data-princess=IMG_DATA["princess.webp"] data-name="오로라">
+      <button class="princessBtn on" data-princess="princess.webp" data-name="오로라">
         <img data-img="princess.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""><span>오로라</span></button>
     </div>
     <div class="sliderRow">
@@ -336,7 +336,7 @@ document.querySelectorAll(".princessBtn").forEach(function(b){
     document.querySelectorAll(".princessBtn").forEach(function(x){
       x.classList.toggle("on",x===b)});
     var img=$("princessImg");
-    img.src=b.dataset.princess;
+    img.src=IMG_DATA[b.dataset.princess];
     img.classList.remove("swap");void img.offsetWidth;img.classList.add("swap");
     sparkle();burst(18,false);
     toast(b.dataset.name+" 등장!",1300);
