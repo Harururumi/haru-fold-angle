@@ -1,7 +1,7 @@
-// 접는 각도 놀이 오프라인 캐시 (v1.5 본체는 그대로, 불러오기 파일만 저장)
-const CACHE = 'haru-fold-angle-v1.5-offline1';
+// 접는 각도 놀이 오프라인 캐시 (v1.6 본체는 그대로, 불러오기 파일만 저장)
+const CACHE = 'haru-fold-angle-v1.6-offline1';
 const PARTS = Array.from({length: 3}, (_, i) =>
-  'parts/part-' + String(i).padStart(2, '0') + '.txt?v=1.5');
+  'parts/part-' + String(i).padStart(2, '0') + '.txt?v=1.6');
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', ...PARTS];
 
 self.addEventListener('install', (event) => {
